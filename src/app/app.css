@@ -1,0 +1,6 @@
+.out-of-stock { opacity: 0.6; }
+.inactive-user { opacity: 0.5; filter: grayscale(1); }
+.active-btn { font-weight: bold; text-decoration: underline; }
+.msg-success { background: #e6ffe6; color: #2e7d32; }
+.msg-warning { background: #fff8e1; color: #f57f17; }
+.msg-error   { background: #fdecea; color: #c62828; }
